@@ -30,6 +30,7 @@
 
 // Eigen include
 #include <Eigen/Geometry>
+#include <limits>
 #include <septentrio_gnss_driver/communication/settings_helpers.hpp>
 #include <septentrio_gnss_driver/node/rosaic_node_ros1.hpp>
 
@@ -102,7 +103,7 @@ namespace rosaic_node {
         param("leap_seconds", settings_.leap_seconds, -128);
 
         param("configure_rx", settings_.configure_rx, true);
-        param("persist_configuration", settings_.persist_configuration, false);
+        param("persist_configuration", settings_.persist_configuration, true);
 
         param("custom_commands_file", settings_.custom_commands_file,
               static_cast<std::string>(""));
@@ -185,6 +186,7 @@ namespace rosaic_node {
         param("publish/navsatfix", settings_.publish_navsatfix, true);
         param("publish/gpsfix", settings_.publish_gpsfix, false);
         param("publish/pose", settings_.publish_pose, false);
+        param("publish/heading", settings_.publish_heading, false);
         param("publish/diagnostics", settings_.publish_diagnostics, false);
         param("publish/aimplusstatus", settings_.publish_aimplusstatus, false);
         param("publish/galauthstatus", settings_.publish_galauthstatus, false);
@@ -583,13 +585,13 @@ namespace rosaic_node {
                     "Deprecation warning: parameter ntrip_settings/rx_input_corrections_serial has been removed, see README under section rtk_settings.");
         }
 
-        if (settings_.publish_atteuler)
+        if (settings_.publish_atteuler || settings_.publish_heading)
         {
             if (!settings_.multi_antenna)
             {
                 this->log(
                     log_level::WARN,
-                    "AttEuler needs multi-antenna receiver. Multi-antenna setting automatically activated. Deactivate publishing of AttEuler if multi-antenna operation is not available.");
+                    "Attitude output needs a multi-antenna receiver. Multi-antenna setting automatically activated.");
                 settings_.multi_antenna = true;
             }
         }

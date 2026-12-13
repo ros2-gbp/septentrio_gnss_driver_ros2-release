@@ -26,7 +26,6 @@ Please [let the maintainers know](mailto:githubuser@septentrio.com?subject=[GitH
 |---|---|---|---|---|
 | Humble | [![Hdev](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FHdev__septentrio_gnss_driver__ubuntu_jammy_amd64)](https://build.ros2.org/job/Hdev__septentrio_gnss_driver__ubuntu_jammy_amd64/) | [![Hsrc](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FHsrc_uJ__septentrio_gnss_driver__ubuntu_jammy__source)](https://build.ros2.org/job/Hsrc_uJ__septentrio_gnss_driver__ubuntu_jammy__source/) | [![Hbin](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FHbin_uJ64__septentrio_gnss_driver__ubuntu_jammy_amd64__binary)](https://build.ros2.org/job/Hbin_uJ64__septentrio_gnss_driver__ubuntu_jammy_amd64__binary/) | [![Hbin_arm64](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FHbin_ujv8_uJv8__septentrio_gnss_driver__ubuntu_jammy_arm64__binary)](https://build.ros2.org/job/Hbin_ujv8_uJv8__septentrio_gnss_driver__ubuntu_jammy_arm64__binary/) |
 | Jazzy | [![Jdev](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FJdev__septentrio_gnss_driver__ubuntu_noble_amd64)](https://build.ros2.org/job/Jdev__septentrio_gnss_driver__ubuntu_noble_amd64/) | [![Jsrc](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FJsrc_uN__septentrio_gnss_driver__ubuntu_noble__source)](https://build.ros2.org/job/Jsrc_uN__septentrio_gnss_driver__ubuntu_noble__source/) | [![Jbin](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FJbin_uN64__septentrio_gnss_driver__ubuntu_noble_amd64__binary)](https://build.ros2.org/job/Jbin_uN64__septentrio_gnss_driver__ubuntu_noble_amd64__binary/) | [![Jbin_arm64](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FJbin_unv8_uNv8__septentrio_gnss_driver__ubuntu_noble_arm64__binary)](https://build.ros2.org/job/Jbin_unv8_uNv8__septentrio_gnss_driver__ubuntu_noble_arm64__binary/) |
-| Kilted | [![Kdev](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FKdev__septentrio_gnss_driver__ubuntu_noble_amd64)](https://build.ros2.org/job/Kdev__septentrio_gnss_driver__ubuntu_noble_amd64/) | [![Ksrc](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FKsrc_uN__septentrio_gnss_driver__ubuntu_noble__source)](https://build.ros2.org/job/Ksrc_uN__septentrio_gnss_driver__ubuntu_noble__source/) | [![Kbin](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FKbin_uN64__septentrio_gnss_driver__ubuntu_noble_amd64__binary)](https://build.ros2.org/job/Kbin_uN64__septentrio_gnss_driver__ubuntu_noble_amd64__binary/) | [![Kbin_arm64](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FKbin_unv8_uNv8__septentrio_gnss_driver__ubuntu_noble_arm64__binary)](https://build.ros2.org/job/Kbin_unv8_uNv8__septentrio_gnss_driver__ubuntu_noble_arm64__binary/) |
 | Lyrical | [![Ldev](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FLdev__septentrio_gnss_driver__ubuntu_resolute_amd64)](https://build.ros2.org/job/Ldev__septentrio_gnss_driver__ubuntu_resolute_amd64/) | [![Lsrc](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FLsrc_uR__septentrio_gnss_driver__ubuntu_resolute__source)](https://build.ros2.org/job/Lsrc_uR__septentrio_gnss_driver__ubuntu_resolute__source/) | [![Lbin](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FLbin_uR64__septentrio_gnss_driver__ubuntu_resolute_amd64__binary)](https://build.ros2.org/job/Lbin_uR64__septentrio_gnss_driver__ubuntu_resolute_amd64__binary/) | [![Lbin_arm64](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FLbin_armv8_uRv8__septentrio_gnss_driver__ubuntu_resolute_arm64__binary)](https://build.ros2.org/job/Lbin_armv8_uRv8__septentrio_gnss_driver__ubuntu_resolute_arm64__binary/) |
 | Rolling | [![Rdev](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FRdev__septentrio_gnss_driver__ubuntu_resolute_amd64)](https://build.ros2.org/job/Rdev__septentrio_gnss_driver__ubuntu_resolute_amd64/) | [![Rsrc](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FRsrc_uR__septentrio_gnss_driver__ubuntu_resolute__source)](https://build.ros2.org/job/Rsrc_uR__septentrio_gnss_driver__ubuntu_resolute__source/) | [![Rbin](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FRbin_uR64__septentrio_gnss_driver__ubuntu_resolute_amd64__binary)](https://build.ros2.org/job/Rbin_uR64__septentrio_gnss_driver__ubuntu_resolute_amd64__binary/) | [![Rbin_arm64](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fbuild.ros2.org%2Fjob%2FRbin_unv8_uRv8__septentrio_gnss_driver__ubuntu_resolute_arm64__binary)](https://build.ros2.org/job/Rbin_unv8_uRv8__septentrio_gnss_driver__ubuntu_resolute_arm64__binary/) |
 
@@ -729,6 +728,7 @@ The following is a list of ROSaic parameters found in the `config/rover.yaml` fi
     + `publish.navsatfix`: `true` to publish `sensor_msgs/NavSatFix.msg` messages into the topic `/navsatfix`
     + `publish.gpsfix`: `true` to publish `gps_msgs/GPSFix.msg` messages into the topic `/gpsfix`
     + `publish.pose`: `true` to publish `geometry_msgs/PoseWithCovarianceStamped.msg` messages into the topic `/pose`
+    + `publish.heading`: `true` to publish GNSS yaw as `sensor_msgs/Imu` messages into the topic `/heading`
     + `publish.twist`: `true` to publish `geometry_msgs/TwistWithCovarianceStamped.msg` messages into the topics `/twist_gnss` and `/twist_ins` respectively 
     + `publish.diagnostics`: `true` to publish `diagnostic_msgs/DiagnosticArray.msg` messages into the topic `/diagnostics`. For INS with VSM, the status of the VSM input is also reported, i.e., wether it is accepted or rejected by the Rx. This requires the `ExtSensorMeas` SBF block, which is streamed if `publish.extsensormeas` or `publish.imu` is enabled.
     + `publish.insnavcart`: `true` to publish `septentrio_gnss_driver/INSNavCart.msg` message into the topic`/insnavcart` 
@@ -793,6 +793,44 @@ A selection of NMEA sentences, the majority being standardized sentences, and pr
   + `/localization_ecef`: publishes generic ROS message [`nav_msgs/Odometry.msg`](https://docs.ros2.org/foxy/api/nav_msgs/msg/Odometry.html), converted from the SBF blocks `INSNavCart` and `INSNavGeod`.
     + The ROS message [`nav_msgs/Odometry.msg`](https://docs.ros2.org/foxy/api/nav_msgs/msg/Odometry.html) can be fed directly into the [`robot_localization`](https://docs.ros.org/en/api/robot_localization/html/preparing_sensor_data.html) of the ROS navigation stack. Note that `use_ros_axis_orientation` should be set to `true` to adhere to the ENU convention.
 </details>
+
+### Handling of PVT solution type
+The `mode` field of `PVTCartesian`, `PVTGeodetic`, `PosCovCartesian`, `PosCovGeodetic`, `VelCovCartesian`, `VelCovGeodetic`, `VectorInfoCart` and `VectorInfoGeod`, and the `gnss_mode` field of `INSNavCart` and `INSNavGeod`, are bitfields: bits 0-3 hold the type of PVT solution, while the upper bits are reserved or carry independent flags.
+
+For the eight non-INS blocks listed above:
+
+| Bits | Meaning |
+| ---- | ------- |
+| 0-3 | Type of PVT solution |
+| 4-5 | Reserved |
+| 6 | Set if the command `setPVTMode, Static, , auto` was entered and the receiver is still in the process of determining its fixed position |
+| 7 | 2D/3D flag, set in 2D mode (height assumed constant and not computed) |
+
+For `INSNavCart` and `INSNavGeod` bits 0-3 are the same, but the upper bits follow `AttEuler`:
+
+| Bits | Meaning |
+| ---- | ------- |
+| 0-3 | Type of PVT solution |
+| 4-6 | Reserved |
+| 7 | Set when GNSS-based attitude is not requested by the user; in that case all the other bits are zero |
+
+Because of the upper bits, the natural `msg.mode == 4` test for an RTK fixed solution fails whenever the receiver is in 2D mode, since the byte is then 132. The type of PVT solution must therefore be masked out before it is compared. Each of these messages carries named constants for this purpose, so applications do not have to re-derive the mapping from the SBF Reference Guide:
+
+```c++
+if ((msg.mode & PVTGeodetic::MODE_TYPE_MASK) == PVTGeodetic::MODE_RTK_FIXED)
+{
+  // ...
+}
+```
+
+The available values are `MODE_NO_PVT`, `MODE_STANDALONE`, `MODE_DGNSS`, `MODE_FIXED_LOCATION`, `MODE_RTK_FIXED`, `MODE_RTK_FLOAT`, `MODE_SBAS`, `MODE_MOVING_BASE_RTK_FIXED`, `MODE_MOVING_BASE_RTK_FLOAT` and `MODE_PPP`. The flags in the upper bits are exposed as constants as well, `MODE_FLAG_BASE_AUTO` and `MODE_FLAG_2D` for the non-INS blocks and `MODE_FLAG_GNSS_ATTITUDE_NOT_REQUESTED` for the INS blocks, and are tested directly:
+
+```c++
+if (msg.mode & PVTGeodetic::MODE_FLAG_2D)
+{
+  // ...
+}
+```
 
 ## Suggestions for Improvements
 <details>
